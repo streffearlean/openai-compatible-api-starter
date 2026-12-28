@@ -1,8 +1,5 @@
 # openai-compatible-api-starter
-基于 OpenAI 标准协议的多模型快速接入脚手架，一行代码切换 GPT、Claude、DeepSeek 等主流大模型，附 Python、curl 接入示例与主流工具兼容指南。
-# openai-compatible-api-starter
-
-> OpenAI 兼容大模型接口的快速接入模板 —— 改两行配置，现有代码接入 GPT、Claude、DeepSeek、Qwen 等模型。
+基于 OpenAI 标准协议的多模型快速接入脚手架，一行代码切换 GPT、Claude、DeepSeek 等主流大模型。
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![OpenAI Compatible](https://img.shields.io/badge/API-OpenAI%20Compatible-412991)
